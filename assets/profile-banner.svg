@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">Portfólio de Luiz Felippe Fuly Netto da Silva</title>
+<desc id="desc">Banner de portfólio de desenvolvimento de software, com elementos de interface e código.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#1c3150"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#45d6c5"/><stop offset="1" stop-color="#7c9cff"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6ee7d8" stop-opacity=".3"/><stop offset="1" stop-color="#8b9cff" stop-opacity=".02"/></linearGradient>
+</defs>
+<rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+<circle cx="1120" cy="48" r="190" fill="url(#glow)"/>
+<circle cx="1180" cy="330" r="170" fill="url(#glow)"/>
+<g opacity=".18" stroke="#b8d2f5"><path d="M0 80H1280M0 160H1280M0 240H1280M0 320H1280"/><path d="M160 0V360M320 0V360M480 0V360M640 0V360M800 0V360M960 0V360M1120 0V360"/></g>
+<rect x="68" y="62" width="10" height="235" rx="5" fill="url(#accent)"/>
+<text x="108" y="105" fill="#78dfd4" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="5">PORTFÓLIO • DESENVOLVIMENTO</text>
+<text x="108" y="177" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="43" font-weight="750">Luiz Felippe Fuly Netto da Silva</text>
+<text x="110" y="222" fill="#cad7e8" font-family="Segoe UI,Arial,sans-serif" font-size="22">Projetos próprios • aplicações web • tecnologia educacional • Android</text>
+<g transform="translate(920 83)">
+  <rect width="286" height="188" rx="18" fill="#0b1220" stroke="#526b8e" stroke-width="2"/>
+  <path d="M0 48H286" stroke="#526b8e" stroke-width="2"/>
+  <circle cx="24" cy="24" r="6" fill="#ff7a7a"/><circle cx="45" cy="24" r="6" fill="#ffd166"/><circle cx="66" cy="24" r="6" fill="#5ee0b5"/>
+  <text x="24" y="86" fill="#85e3d8" font-family="Consolas,monospace" font-size="17">const portfolio = {</text>
+  <text x="42" y="117" fill="#d3e1f2" font-family="Consolas,monospace" font-size="16">web: true,</text>
+  <text x="42" y="146" fill="#d3e1f2" font-family="Consolas,monospace" font-size="16">learning: 'always'</text>
+  <text x="24" y="174" fill="#85e3d8" font-family="Consolas,monospace" font-size="17">};</text>
+</g>
+</svg>
