@@ -24,19 +24,35 @@ Este perfil reúne projetos que representam minha evolução prática. Cada repo
 
 ### Educação e aprendizagem
 
-| Projeto | O que estou construindo | Tecnologias |
-| --- | --- | --- |
-| [Matemática pro ENEM](https://github.com/LLLuizin/Matematica-pro-enem) | Plataforma de estudo com tópicos, exercícios, figuras e visualizações interativas. | Next.js, React, TypeScript, Tailwind CSS |
-| [Biologia para o ENEM](https://github.com/LLLuizin/A-verdadeira-biologia-para-o-enem) | Conteúdo organizado por temas, exemplos do cotidiano e recursos visuais para apoiar o estudo. | Next.js, React, TypeScript, Tailwind CSS |
-| [Física na Real](https://github.com/LLLuizin/Fisica-enemm) | Aplicação de Física com questões, acompanhamento local e simulações interativas. | React, JavaScript, Vite, Tailwind CSS |
+**[Matemática pro ENEM](https://github.com/LLLuizin/Matematica-pro-enem)**  
+Plataforma de estudo com tópicos, exercícios, figuras e visualizações interativas.
+
+<a href="https://github.com/LLLuizin/Matematica-pro-enem"><img src="https://raw.githubusercontent.com/LLLuizin/Matematica-pro-enem/main/portfolio-preview.png" alt="Tela inicial da Matemática pro ENEM" width="720"></a>
+
+**[Biologia para o ENEM](https://github.com/LLLuizin/A-verdadeira-biologia-para-o-enem)**  
+Conteúdo organizado por temas, exemplos do cotidiano e recursos visuais para apoiar o estudo.
+
+<a href="https://github.com/LLLuizin/A-verdadeira-biologia-para-o-enem"><img src="https://raw.githubusercontent.com/LLLuizin/A-verdadeira-biologia-para-o-enem/main/portfolio-preview.png" alt="Tela inicial de Biologia para o ENEM" width="720"></a>
+
+**[Física na Real](https://github.com/LLLuizin/Fisica-enemm)**  
+Aplicação de Física com questões, acompanhamento local e simulações interativas.
+
+<a href="https://github.com/LLLuizin/Fisica-enemm"><img src="https://raw.githubusercontent.com/LLLuizin/Fisica-enemm/main/portfolio-preview.png" alt="Tela inicial de Física na Real" width="720"></a>
 
 ### Aplicações e produtos
 
-| Projeto | O que estou construindo | Tecnologias |
-| --- | --- | --- |
-| [Luizin Mats](https://github.com/LLLuizin/Luizin-mats-com-lojinha) | Jogo de matemática com dificuldade progressiva, XP, moedas virtuais, loja e perfis. | HTML, CSS, JavaScript, Supabase |
-| [Escola Conectada](https://github.com/LLLuizin/escola-conectada1) | Protótipo de plataforma educacional com catálogo de cursos, autenticação e área do aluno. | HTML, CSS, JavaScript, Supabase |
-| [Água da Letícia](https://github.com/LLLuizin/agua-da-leticia-mais-bonito) | Aplicativo Android de lembretes de hidratação usando recursos nativos de agendamento e notificação. | Java, Android SDK |
+**[Luizin Mats](https://github.com/LLLuizin/Luizin-mats-com-lojinha)**  
+Jogo de matemática com dificuldade progressiva, XP, moedas virtuais, loja e perfis.
+
+<a href="https://github.com/LLLuizin/Luizin-mats-com-lojinha"><img src="https://raw.githubusercontent.com/LLLuizin/Luizin-mats-com-lojinha/main/portfolio-preview.png" alt="Tela inicial do Luizin Mats" width="720"></a>
+
+**[Escola Conectada](https://github.com/LLLuizin/escola-conectada1)**  
+Protótipo de plataforma educacional com catálogo de cursos, autenticação e área do aluno.
+
+<a href="https://github.com/LLLuizin/escola-conectada1"><img src="https://raw.githubusercontent.com/LLLuizin/escola-conectada1/main/portfolio-preview.png" alt="Página inicial da Escola Conectada" width="720"></a>
+
+**[Água da Letícia](https://github.com/LLLuizin/agua-da-leticia-mais-bonito)**  
+Aplicativo Android de lembretes de hidratação usando recursos nativos de agendamento e notificação. A captura de tela deste app será adicionada quando houver um emulador ou dispositivo Android disponível para registrar a interface real.
 
 ## Tecnologias
 
